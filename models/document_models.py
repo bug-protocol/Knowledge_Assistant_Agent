@@ -13,3 +13,11 @@ class Chunk:
     text: str
     metadata: dict = field(default_factory=dict)
     embedding: list[float] | None = None
+    
+
+@dataclass
+class RetrievedChunk:
+    id: str
+    text: str
+    metadata: dict = field(default_factory=dict)
+    distance: float | None = None
