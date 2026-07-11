@@ -31,3 +31,12 @@ class Config:
     CHUNK_SIZE = int(os.getenv("CHUNK_SIZE", 500))
     CHUNK_OVERLAP = int(os.getenv("CHUNK_OVERLAP", 100))
     MAX_DISTANCE = float(os.getenv("MAX_DISTANCE", 1.2))
+    
+    CLINICAL_TRIALS_API_URL = os.getenv(
+    "CLINICAL_TRIALS_API_URL",
+    "https://clinicaltrials.gov/api/v2"
+)
+
+    CLINICAL_TRIALS_PAGE_SIZE = int(
+        os.getenv("CLINICAL_TRIALS_PAGE_SIZE", 5)
+    )
